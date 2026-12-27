@@ -1,0 +1,43 @@
+name: Something is wrong
+description: A crash, a bug, or something that looks or sounds off
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what Squash did instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options: [Once, Sometimes, Every time]
+    validations:
+      required: true
+  - type: input
+    id: daw
+    attributes:
+      label: Your DAW and its version
+      placeholder: Ableton Live 12.2
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options: [Windows 11, Windows 10, Mac (Apple Silicon), Mac (Intel)]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Squash version
+      description: At the bottom right of its window.
+      placeholder: v0.9.0
+  - type: textarea
+    id: report
+    attributes:
+      label: Report and pictures
+      description: Click Save report at the bottom left of Squash and drag the file in here. It has no audio and no names. Screenshots help too.
