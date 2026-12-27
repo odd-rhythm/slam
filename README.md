@@ -1,10 +1,10 @@
-# Squash
+# Slam
 
 **Loud down, quiet up, in three bands at once.**
 
-Squash is a VST3 multiband compressor in the spirit of OTT. A little adds density and detail, a lot flattens everything, and a spectral mode does it frequency by frequency for the cleanest result.
+Slam is a VST3 multiband compressor in the spirit of OTT. A little adds density and detail, a lot flattens everything, and a spectral mode does it frequency by frequency for the cleanest result.
 
-![The Squash window](images/squash.png)
+![The Slam window](images/slam.png)
 
 ## What it does
 
@@ -32,9 +32,9 @@ Squash is a VST3 multiband compressor in the spirit of OTT. A little adds densit
 
 1. Close your DAW and run the setup file.
 2. Windows may say it protected your PC, because the installer isn't signed yet. Click **More info**, then **Run anyway**.
-3. Open your DAW and put Squash on a track. If it isn't in the list, let the DAW scan for plugins again.
+3. Open your DAW and put Slam on a track. If it isn't in the list, let the DAW scan for plugins again.
 
-A one-page guide comes with it, and the first time you open Squash it shows you around.
+A one-page guide comes with it, and the first time you open Slam it shows you around.
 
 ## Start here
 
@@ -47,6 +47,6 @@ A one-page guide comes with it, and the first time you open Squash it shows you 
 
 **[Report a problem or share an idea](../../issues/new/choose)**
 
-For a problem, click **Save report** at the bottom left of Squash and drag the file it saves into your post. If your DAW crashed, open the project again first. The report holds your settings, your DAW and your system. It has no audio and no names, and Squash never sends anything by itself. Posts here are public, so please don't attach unreleased music.
+For a problem, click **Save report** at the bottom left of Slam and drag the file it saves into your post. If your DAW crashed, open the project again first. The report holds your settings, your DAW and your system. It has no audio and no names, and Slam never sends anything by itself. Posts here are public, so please don't attach unreleased music.
 
 This is a test version, so expect a few rough edges.
