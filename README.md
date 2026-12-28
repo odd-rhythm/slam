@@ -26,13 +26,21 @@ Slam is a VST3 multiband compressor in the spirit of OTT. A little adds density 
 | | |
 |---|---|
 | **Windows** | Windows 10 or 11, 64-bit, and a DAW that runs VST3 plugins |
-| **Mac** | In the works |
+| **Mac** | Apple Silicon or Intel, and a DAW that runs VST3 plugins (so not Logic or GarageBand). New: tried on just one Mac outside of automatic tests so far |
 
 ### Installing on Windows
 
 1. Close your DAW and run the setup file.
 2. Windows may say it protected your PC, because the installer isn't signed yet. Click **More info**, then **Run anyway**.
 3. Open your DAW and put Slam on a track. If it isn't in the list, let the DAW scan for plugins again.
+
+### Installing on a Mac
+
+1. Close your DAW, open the zip and double-click **Install Slam.pkg**.
+2. macOS will block it, because it isn't signed with a paid Apple account yet. Close that message, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. On macOS 12 or older it's **System Preferences > Security & Privacy**.
+3. Open your DAW and put Slam on a track. If it isn't in the list, let the DAW scan for plugins again.
+
+**Mac testers wanted:** please [tell me how it went](../../issues/new/choose), also when it just works.
 
 A one-page guide comes with it, and the first time you open Slam it shows you around.
 
